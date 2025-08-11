@@ -1,0 +1,23 @@
+# .gitignore
+
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Chat logs and outputs
+logs/
+*.csv
+
+# Streamlit temp files
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
